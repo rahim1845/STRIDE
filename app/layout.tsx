@@ -5,6 +5,7 @@ import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import Nav from "@/components/ui/Nav";
 import Footer from "@/components/ui/Footer";
 import Cursor from "@/components/ui/Cursor";
+import SiteLoader from "@/components/ui/SiteLoader";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -64,6 +65,7 @@ export default function RootLayout({
           <Footer />
         </SmoothScrollProvider>
         <Cursor />
+        <SiteLoader />
       </body>
     </html>
   );
